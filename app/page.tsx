@@ -1102,16 +1102,25 @@ export default function Home() {
               Ready to edit?
             </h2>
             <p className="text-sm sm:text-base text-color-fg-muted font-mono leading-relaxed uppercase tracking-wider max-w-lg">
-              Let&apos;s talk about your next cut. Grab a slot directly on the calendar or shoot an email.
+              Let&apos;s talk about your next cut. Grab a slot directly on the calendar, start a WhatsApp chat, or shoot an email.
             </p>
 
             {/* Email form simulator & Booking pills */}
             <div className="w-full mt-8 flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="mailto:sahil@mohdsahil.com"
+                href="mailto:mohdsahil1051@gmail.com"
                 className="bg-zinc-950 border border-border-subtle hover:border-white font-mono text-xs uppercase tracking-wider text-white px-8 py-4 rounded-xl flex items-center justify-center gap-2 transition-all cursor-pointer"
               >
                 <span>EMAIL DIRECT</span>
+              </a>
+              <a
+                href="https://wa.me/919354707594?text=Hi%20Mohd%20Sahil,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20video%20editing%20project!"
+                target="_blank"
+                rel="noreferrer"
+                className="bg-zinc-950 border border-border-subtle hover:border-green-500 font-mono text-xs uppercase tracking-wider text-white px-8 py-4 rounded-xl flex items-center justify-center gap-2 transition-all cursor-pointer hover:text-green-400"
+              >
+                <span>WHATSAPP CHAT</span>
+                <ArrowUpRight className="w-4 h-4" />
               </a>
               <a
                 href="https://calendly.com"
@@ -1120,8 +1129,15 @@ export default function Home() {
                 className="bg-color-accent-orange text-white hover:bg-color-accent-hover font-mono text-xs uppercase tracking-wider px-8 py-4 rounded-xl flex items-center justify-center gap-2 transition-all cursor-pointer font-semibold"
               >
                 <span>BOOK A SESSION</span>
-                <ArrowUpRight className="w-4 h-4" />
+                <Calendar className="w-4 h-4" />
               </a>
+            </div>
+
+            {/* Direct contact list */}
+            <div className="flex flex-col sm:flex-row gap-6 mt-8 text-xs font-mono tracking-wider uppercase text-color-fg-muted">
+              <span>EMAIL: <a href="mailto:mohdsahil1051@gmail.com" className="text-white hover:text-color-accent-orange transition-colors">mohdsahil1051@gmail.com</a></span>
+              <span className="hidden sm:inline">·</span>
+              <span>TEL: <a href="tel:+919354707594" className="text-white hover:text-color-accent-orange transition-colors">+91 9354707594</a></span>
             </div>
 
             {/* Micro branding footer */}
