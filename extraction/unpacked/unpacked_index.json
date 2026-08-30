@@ -1,0 +1,141 @@
+{
+  "processed": 12,
+  "succeeded": 12,
+  "failed": 0,
+  "skipped": 5,
+  "timedOut": 0,
+  "totalJsxMatches": 0,
+  "perChunk": [
+    {
+      "rel": "app.framerstatic.com/chunk-GL6GZPCT.mjs",
+      "ok": false,
+      "skipped": true,
+      "reason": "too-small",
+      "inputBytes": 5087
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/AKY6DYKHo.RELOscrx.mjs",
+      "ok": true,
+      "inputBytes": 35540,
+      "outputBytes": 57655,
+      "jsxMatches": 0,
+      "ms": 155
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/PX9hIOIVM.CrDUpuyW.mjs",
+      "ok": true,
+      "inputBytes": 19653,
+      "outputBytes": 24634,
+      "jsxMatches": 0,
+      "ms": 17
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/RecTimer.BDamQKC1.mjs",
+      "ok": true,
+      "inputBytes": 31903,
+      "outputBytes": 47615,
+      "jsxMatches": 0,
+      "ms": 52
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/ct4mKybhn1YjN3EiVlnLLOmj5sNUxG-C2ncdus9eaos.Cm6GnGSy.mjs",
+      "ok": false,
+      "skipped": true,
+      "reason": "too-small",
+      "inputBytes": 1087
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/framer.CWQx4mjv.mjs",
+      "ok": true,
+      "inputBytes": 486167,
+      "outputBytes": 743243,
+      "jsxMatches": 0,
+      "ms": 1079
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/gpufTpA3b.XHCDK5j9.mjs",
+      "ok": false,
+      "skipped": true,
+      "reason": "too-small",
+      "inputBytes": 1941
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/motion.BKNsybgV.mjs",
+      "ok": true,
+      "inputBytes": 151399,
+      "outputBytes": 247585,
+      "jsxMatches": 0,
+      "ms": 459
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rCLpRtOHL.CGMUjzRJ.mjs",
+      "ok": true,
+      "inputBytes": 9604,
+      "outputBytes": 11092,
+      "jsxMatches": 0,
+      "ms": 5
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/react.D20wc1Tc.mjs",
+      "ok": true,
+      "inputBytes": 144643,
+      "outputBytes": 256416,
+      "jsxMatches": 0,
+      "ms": 416
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rkMqKaCG4.Dg0WRx_k.mjs",
+      "ok": true,
+      "inputBytes": 70309,
+      "outputBytes": 116637,
+      "jsxMatches": 0,
+      "ms": 48
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rolldown-runtime.Dh6celcD.mjs",
+      "ok": false,
+      "skipped": true,
+      "reason": "too-small",
+      "inputBytes": 629
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/script_main.vJ91nEwh.mjs",
+      "ok": true,
+      "inputBytes": 331962,
+      "outputBytes": 511491,
+      "jsxMatches": 0,
+      "ms": 309
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/shared-lib.Cvw2yV8X.mjs",
+      "ok": true,
+      "inputBytes": 73902,
+      "outputBytes": 107213,
+      "jsxMatches": 0,
+      "ms": 70
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/vbTtQKoql.BmPE1e28.mjs",
+      "ok": false,
+      "skipped": true,
+      "reason": "too-small",
+      "inputBytes": 1942
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/x86Fka0x_.EL8XOkmN.mjs",
+      "ok": true,
+      "inputBytes": 23437,
+      "outputBytes": 47519,
+      "jsxMatches": 0,
+      "ms": 20
+    },
+    {
+      "rel": "framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/y7nbE6Esj4aesDZWQ-OoTso3pJWkwl8D5syEhmnvqDQ.mqR8MrWP.mjs",
+      "ok": true,
+      "inputBytes": 270038,
+      "outputBytes": 463308,
+      "jsxMatches": 0,
+      "ms": 261
+    }
+  ]
+}

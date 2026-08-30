@@ -1,0 +1,115 @@
+{
+  "canonicalUrl": "https://framerusercontent.com/modules/sDL8yxB72WzLyE8khoj6/fZCZovslchBuN66ZOc9Y/VZlCIATRE.js",
+  "mapUrl": "https://framerusercontent.com/modules/sDL8yxB72WzLyE8khoj6/fZCZovslchBuN66ZOc9Y/VZlCIATRE.map",
+  "chunkHash": "VZlCIATRE",
+  "assetId": "sDL8yxB72WzLyE8khoj6",
+  "versionId": "fZCZovslchBuN66ZOc9Y",
+  "dependencies": [
+    "https://framerusercontent.com/modules/UuqNurwvyiUFsmws9hT7/whE3aogL6xWxssJjkWEj/gXOiZJ8Yq.js"
+  ],
+  "externalImports": [],
+  "framerMetadata": {
+    "exports": {
+      "Props": {
+        "type": "tsType",
+        "annotations": {
+          "framerContractVersion": "1"
+        }
+      },
+      "default": {
+        "type": "reactComponent",
+        "name": "FramerVZlCIATRE",
+        "slots": [],
+        "annotations": {
+          "framerDisplayContentsDiv": "false",
+          "framerImmutableVariables": "true",
+          "framerAutoSizeImages": "true",
+          "framerColorSyntax": "true",
+          "framerComponentViewportWidth": "true",
+          "framerVariables": "{\"GB2wjAge3\":\"eyebrowLeft\",\"ZARAHkuAK\":\"eyebrowRight\"}",
+          "framerCanvasComponentVariantDetails": "{\"propertyName\":\"variant\",\"data\":{\"default\":{\"layout\":[\"fixed\",\"auto\"]},\"Kw8lCK_uy\":{\"layout\":[\"fixed\",\"auto\"]}}}",
+          "framerIntrinsicWidth": "1200",
+          "framerIntrinsicHeight": "44",
+          "framerContractVersion": "1"
+        }
+      },
+      "__FramerMetadata__": {
+        "type": "variable"
+      }
+    }
+  },
+  "addPropertyControls": {
+    "raw": "{variant:{options:[\"kKckAl74f\",\"Kw8lCK_uy\"],optionTitles:[\"Eyebrow\",\"Phone\"],title:\"Variant\",type:ControlType.Enum},GB2wjAge3:{defaultValue:\"(02) — EDITED FOR\",title:\"Eyebrow Left\",type:ControlType.String},onGB2wjAge3Change:{changes:\"GB2wjAge3\",type:ControlType.ChangeHandler},ZARAHkuAK:{defaultValue:\"00:02:00:00\",title:\"Eyebrow Right\",type:ControlType.String},onZARAHkuAKChange:{changes:\"ZARAHkuAK\",type:ControlType.ChangeHandler}}",
+    "props": {
+      "variant": {
+        "raw": "{options:[\"kKckAl74f\",\"Kw8lCK_uy\"],optionTitles:[\"Eyebrow\",\"Phone\"],title:\"Variant\",type:ControlType.Enum}",
+        "type": "Enum",
+        "title": "Variant",
+        "options": [
+          "kKckAl74f",
+          "Kw8lCK_uy"
+        ],
+        "optionTitles": [
+          "Eyebrow",
+          "Phone"
+        ]
+      },
+      "GB2wjAge3": {
+        "raw": "{defaultValue:\"(02) — EDITED FOR\",title:\"Eyebrow Left\",type:ControlType.String}",
+        "type": "String",
+        "title": "Eyebrow Left",
+        "defaultValue": "(02) — EDITED FOR"
+      },
+      "onGB2wjAge3Change": {
+        "raw": "{changes:\"GB2wjAge3\",type:ControlType.ChangeHandler}",
+        "type": "ChangeHandler",
+        "changes": "GB2wjAge3"
+      },
+      "ZARAHkuAK": {
+        "raw": "{defaultValue:\"00:02:00:00\",title:\"Eyebrow Right\",type:ControlType.String}",
+        "type": "String",
+        "title": "Eyebrow Right",
+        "defaultValue": "00:02:00:00"
+      },
+      "onZARAHkuAKChange": {
+        "raw": "{changes:\"ZARAHkuAK\",type:ControlType.ChangeHandler}",
+        "type": "ChangeHandler",
+        "changes": "ZARAHkuAK"
+      }
+    }
+  },
+  "defaultProps": {
+    "height": 44,
+    "width": 1200
+  },
+  "displayName": "Section Eyebrow",
+  "wrappedName": "FramerVZlCIATRE",
+  "authoredName": "Component",
+  "framerCss": [
+    "@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }",
+    ".framer-92w9P.framer-q4k0ry, .framer-92w9P .framer-q4k0ry { display: block; }",
+    ".framer-92w9P.framer-15scvjm { align-content: flex-start; align-items: flex-start; display: flex; flex-direction: column; flex-wrap: nowrap; gap: 0px; height: min-content; justify-content: flex-start; padding: 0px; position: relative; width: 1200px; }",
+    ".framer-92w9P .framer-1y37smp { flex: none; height: 1px; overflow: var(--overflow-clip-fallback, clip); position: relative; width: 100%; }",
+    ".framer-92w9P .framer-182ymac { flex: none; height: 100%; left: 0px; position: absolute; top: 0px; width: 100%; }",
+    ".framer-92w9P .framer-1r25lei { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: row; flex-wrap: nowrap; height: min-content; justify-content: space-between; padding: 0px 40px 0px 40px; position: relative; width: 100%; }",
+    ".framer-92w9P .framer-p98o79 { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 12px; height: min-content; justify-content: flex-start; padding: 8px 0px 0px 0px; position: relative; width: min-content; }",
+    ".framer-92w9P .framer-16dxd5z, .framer-92w9P .framer-dvz1mu { flex: none; height: 10px; position: relative; width: 1px; }",
+    ".framer-92w9P .framer-1dye3q9, .framer-92w9P .framer-ypvb0n, .framer-92w9P .framer-lv6nuw { flex: none; height: auto; position: relative; white-space: pre; width: auto; }",
+    ".framer-92w9P .framer-eu4qye { align-content: center; align-items: center; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 8px; height: min-content; justify-content: flex-start; left: 50%; padding: 8px 0px 0px 0px; position: absolute; top: 0px; width: min-content; z-index: 1; }",
+    ".framer-92w9P .framer-5x5rad { align-content: flex-end; align-items: flex-end; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 12px; height: min-content; justify-content: flex-start; padding: 8px 0px 0px 0px; position: relative; width: min-content; }",
+    ".framer-92w9P.framer-v-d9s88u .framer-1r25lei { padding: 0px 20px 0px 20px; }",
+    "...sharedStyle.css"
+  ],
+  "serializationHash": "framer-92w9P",
+  "annotations": {
+    "framerIntrinsicHeight": "44",
+    "framerIntrinsicWidth": "1200",
+    "framerCanvasComponentVariantDetails": "{\"propertyName\":\"variant\",\"data\":{\"default\":{\"layout\":[\"fixed\",\"auto\"]},\"Kw8lCK_uy\":{\"layout\":[\"fixed\",\"auto\"]}}}",
+    "framerVariables": "{\"GB2wjAge3\":\"eyebrowLeft\",\"ZARAHkuAK\":\"eyebrowRight\"}",
+    "framerImmutableVariables": "true",
+    "framerDisplayContentsDiv": "false",
+    "framerAutoSizeImages": "true",
+    "framerComponentViewportWidth": "true",
+    "framerColorSyntax": "true"
+  }
+}

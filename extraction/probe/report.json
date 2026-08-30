@@ -1,0 +1,276 @@
+{
+  "target": "https://anamorph.framer.website/",
+  "timestamp": "2026-08-30T07:37:59.478Z",
+  "response_headers": {
+    "alt-svc": "h3=\":443\"; ma=2592000",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-length": "49493",
+    "content-type": "text/html",
+    "date": "Sun, 30 Aug 2026 07:37:59 GMT",
+    "etag": "\"9eea1e0c9a57d3e1fa2ec781047b923c\"",
+    "last-modified": "Wed, 26 Aug 2026 12:36:07 GMT",
+    "link": "<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\"",
+    "server": "Framer/6443c08",
+    "server-timing": "region;desc=\"us-west-2\", cache;desc=\"cached\", ssg-status;desc=\"optimized\", version;desc=\"6443c08\", instance;desc=\"36959b4\", route;dur=1;desc=\"id=augiA20Il&locale=default\", country;desc=\"US\"",
+    "strict-transport-security": "max-age=31536000",
+    "vary": "Accept-Encoding, Accept",
+    "x-content-type-options": "nosniff"
+  },
+  "stack": [],
+  "uiLibraries": [
+    "styled-components",
+    "Emotion",
+    "clsx / classnames",
+    "cva",
+    "lodash"
+  ],
+  "nextjs": {
+    "isNextJS": false,
+    "version": null,
+    "router": null,
+    "buildId": null,
+    "pages": [],
+    "i18n": null,
+    "config": {},
+    "trailingSlash": null
+  },
+  "react": {
+    "components": [
+      {
+        "name": "Ae",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "At",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Be",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Bi",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Bs",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Bt",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Dl",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Dr",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Dt",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ee",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "El",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Er",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ho",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ht",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ie",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Lt",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Mt",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ne",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ol",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Or",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Os",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Pt",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Qs",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Re",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Rt",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ti",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Tl",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Tr",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Tt",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ue",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Uo",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Vt",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "We",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Ye",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Za",
+        "hooks": [],
+        "props": []
+      },
+      {
+        "name": "Zs",
+        "hooks": [],
+        "props": []
+      }
+    ],
+    "routes": [],
+    "storeSlices": [],
+    "contexts": [],
+    "hooks": []
+  },
+  "tailwind": {
+    "classCount": 0,
+    "classes": [],
+    "analysis": {
+      "colors": [],
+      "spacings": [],
+      "typography": [],
+      "layout": [],
+      "effects": [],
+      "responsive": [],
+      "animations": [],
+      "variants": []
+    }
+  },
+  "css": {},
+  "scripts": [
+    {
+      "url": "https://events.framer.com/script?v=2",
+      "filename": "https___events.framer.com_script_v_2.js",
+      "size": 21233
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/script_main.vJ91nEwh.mjs",
+      "filename": "https___framerusercontent.com_sites_3j7Poy0lZ13UKjfMcAkWTf_script_main.vJ91nEwh.mjs.js",
+      "size": 331910
+    }
+  ],
+  "stylesheets": [
+    {
+      "url": "https://unpkg.com/lenis@1.3.23/dist/lenis.css",
+      "filename": "https___unpkg.com_lenis_1.3.23_dist_lenis.css.css",
+      "size": 513
+    }
+  ],
+  "sourceMaps": [
+    {
+      "type": "external",
+      "mapUrl": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/script_main.vJ91nEwh.mjs.map",
+      "jsFile": "https___framerusercontent.com_sites_3j7Poy0lZ13UKjfMcAkWTf_script_main.vJ91nEwh.mjs.js",
+      "sourceCount": 51
+    }
+  ],
+  "inferred_pkg": {
+    "dependencies": {
+      "styled-components": "^6.0.0",
+      "@emotion/react": "^11.0.0",
+      "@emotion/styled": "^11.0.0",
+      "clsx": "^2.0.0"
+    },
+    "devDependencies": {}
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-08-30T07:38:12.132Z",
+  "url": "https://anamorph.framer.website/",
+  "finalUrl": "https://anamorph.framer.website/",
+  "title": "Anamorph™ — Noah Reyes, Video Editor",
+  "targetHost": "anamorph.framer.website",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "mirroredHosts": [
+    "anamorph.framer.website",
+    "framerusercontent.com",
+    "unpkg.com",
+    "fonts.gstatic.com",
+    "app.framerstatic.com"
+  ],
+  "stats": {
+    "captured": 36,
+    "bytes": 35969434,
+    "skippedTelemetry": 2,
+    "skippedFailed": 0,
+    "skippedTooLarge": 0,
+    "apiReplays": 0,
+    "requestErrors": 11,
+    "wsCaptured": 0,
+    "wsFrames": 0
+  },
+  "responses": [
+    {
+      "url": "https://anamorph.framer.website/",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/html",
+      "localPath": "/anamorph.framer.website/index.html",
+      "size": 822201
+    },
+    {
+      "url": "https://framerusercontent.com/images/kgUn1m7OFfJyo64MbBh9AG3lAoc.png?scale-down-to=2048&width=4800&height=2688",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/kgUn1m7OFfJyo64MbBh9AG3lAoc.png__qbbc47344",
+      "size": 120294
+    },
+    {
+      "url": "https://framerusercontent.com/images/NqT2lKYkuENxmwkazQv8ACVHnA.png?scale-down-to=512&width=1200&height=1200",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/NqT2lKYkuENxmwkazQv8ACVHnA.png__q1aa014a3",
+      "size": 20874
+    },
+    {
+      "url": "https://framerusercontent.com/images/uneKWpYGonP6Jsu5gB5AvQt85A.png?scale-down-to=512&width=800&height=185",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/uneKWpYGonP6Jsu5gB5AvQt85A.png__q840a5225",
+      "size": 5848
+    },
+    {
+      "url": "https://framerusercontent.com/images/KlertkhBNVvqn1OC47v27xOB1E.png?scale-down-to=512&width=820&height=256",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/KlertkhBNVvqn1OC47v27xOB1E.png__q6d46b94a",
+      "size": 6582
+    },
+    {
+      "url": "https://framerusercontent.com/images/47rmSHM7cEm5y8ggVfvWmMvmzC8.png?scale-down-to=512&width=820&height=266",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/47rmSHM7cEm5y8ggVfvWmMvmzC8.png__q943b8715",
+      "size": 8475
+    },
+    {
+      "url": "https://framerusercontent.com/images/DosjC6u9HmbCxtI493idYHxhDDY.png?scale-down-to=512&width=820&height=362",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/DosjC6u9HmbCxtI493idYHxhDDY.png__q4ae7887d",
+      "size": 8752
+    },
+    {
+      "url": "https://framerusercontent.com/images/49U0gO7YB6ifZuFPAu2KpGQfbNI.png?scale-down-to=512&width=800&height=278",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/49U0gO7YB6ifZuFPAu2KpGQfbNI.png__q8a48155e",
+      "size": 8598
+    },
+    {
+      "url": "https://framerusercontent.com/images/48WB60YHCujpyPS4VzmD8AOUIY.jpg?scale-down-to=512&width=1257&height=1257",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/48WB60YHCujpyPS4VzmD8AOUIY.jpg__qac70234e",
+      "size": 30988
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rolldown-runtime.Dh6celcD.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rolldown-runtime.Dh6celcD.mjs",
+      "size": 629
+    },
+    {
+      "url": "https://framerusercontent.com/images/wTYDMBOqLPO3ZeIo4cVIp5BU0.jpg?scale-down-to=512&width=3840&height=2880",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/wTYDMBOqLPO3ZeIo4cVIp5BU0.jpg__q1cb81bd8",
+      "size": 22938
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/react.D20wc1Tc.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/react.D20wc1Tc.mjs",
+      "size": 144643
+    },
+    {
+      "url": "https://unpkg.com/lenis@1.3.23/dist/lenis.css",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "localPath": "/unpkg.com/lenis@1.3.23/dist/lenis.css",
+      "size": 513
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/framer.CWQx4mjv.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/framer.CWQx4mjv.mjs",
+      "size": 486167
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/vbTtQKoql.BmPE1e28.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/vbTtQKoql.BmPE1e28.mjs",
+      "size": 1942
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/gpufTpA3b.XHCDK5j9.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/gpufTpA3b.XHCDK5j9.mjs",
+      "size": 1941
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/motion.BKNsybgV.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/motion.BKNsybgV.mjs",
+      "size": 151399
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/y7nbE6Esj4aesDZWQ-OoTso3pJWkwl8D5syEhmnvqDQ.mqR8MrWP.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/y7nbE6Esj4aesDZWQ-OoTso3pJWkwl8D5syEhmnvqDQ.mqR8MrWP.mjs",
+      "size": 270038
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/shared-lib.Cvw2yV8X.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/shared-lib.Cvw2yV8X.mjs",
+      "size": 73902
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rkMqKaCG4.Dg0WRx_k.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rkMqKaCG4.Dg0WRx_k.mjs",
+      "size": 70309
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/RecTimer.BDamQKC1.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/RecTimer.BDamQKC1.mjs",
+      "size": 31903
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rCLpRtOHL.CGMUjzRJ.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rCLpRtOHL.CGMUjzRJ.mjs",
+      "size": 9604
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/AKY6DYKHo.RELOscrx.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/AKY6DYKHo.RELOscrx.mjs",
+      "size": 35540
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/ct4mKybhn1YjN3EiVlnLLOmj5sNUxG-C2ncdus9eaos.Cm6GnGSy.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/ct4mKybhn1YjN3EiVlnLLOmj5sNUxG-C2ncdus9eaos.Cm6GnGSy.mjs",
+      "size": 1087
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/x86Fka0x_.EL8XOkmN.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/x86Fka0x_.EL8XOkmN.mjs",
+      "size": 23437
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/script_main.vJ91nEwh.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/script_main.vJ91nEwh.mjs",
+      "size": 331962
+    },
+    {
+      "url": "https://framerusercontent.com/assets/FcybOZJ2ipUdK2dQmwN3gFVAvuk.woff2",
+      "method": "GET",
+      "status": 200,
+      "contentType": "font/woff2",
+      "localPath": "/framerusercontent.com/assets/FcybOZJ2ipUdK2dQmwN3gFVAvuk.woff2",
+      "size": 126712
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/PX9hIOIVM.CrDUpuyW.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/PX9hIOIVM.CrDUpuyW.mjs",
+      "size": 19653
+    },
+    {
+      "url": "https://framerusercontent.com/assets/iqEokEjymtQr1bDZBJUpdAKG3A.mp4#t=0.1",
+      "method": "GET",
+      "status": 206,
+      "contentType": "video/mp4",
+      "localPath": "/framerusercontent.com/assets/iqEokEjymtQr1bDZBJUpdAKG3A.mp4",
+      "size": 2699463
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/googlesans/v69/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIKlnrSjiEjo5.woff2",
+      "method": "GET",
+      "status": 200,
+      "contentType": "font/woff2",
+      "localPath": "/fonts.gstatic.com/s/googlesans/v69/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIKlnrSjiEjo5.woff2",
+      "size": 469112
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/googlesans/v69/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrw2IKlnrSjiEjo5.woff2",
+      "method": "GET",
+      "status": 200,
+      "contentType": "font/woff2",
+      "localPath": "/fonts.gstatic.com/s/googlesans/v69/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrw2IKlnrSjiEjo5.woff2",
+      "size": 528188
+    },
+    {
+      "url": "https://app.framerstatic.com/chunk-GL6GZPCT.mjs",
+      "method": "GET",
+      "status": 200,
+      "contentType": "text/javascript",
+      "localPath": "/app.framerstatic.com/chunk-GL6GZPCT.mjs",
+      "size": 5087
+    },
+    {
+      "url": "https://framerusercontent.com/assets/aU7ayUlJ80M1wHVsniHXxsf4QO0.mp4",
+      "method": "GET",
+      "status": 206,
+      "contentType": "video/mp4",
+      "localPath": "/framerusercontent.com/assets/aU7ayUlJ80M1wHVsniHXxsf4QO0.mp4",
+      "size": 12513031
+    },
+    {
+      "url": "https://framerusercontent.com/assets/fFIZSd1iA0bT1JRZnG3ljs6oWCw.mp4#t=0.1",
+      "method": "GET",
+      "status": 206,
+      "contentType": "video/mp4",
+      "localPath": "/framerusercontent.com/assets/fFIZSd1iA0bT1JRZnG3ljs6oWCw.mp4",
+      "size": 7127668
+    },
+    {
+      "url": "https://framerusercontent.com/images/bQNwFMIA2hgOjglkAcIBG0TcOtY.png",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/avif",
+      "localPath": "/framerusercontent.com/images/bQNwFMIA2hgOjglkAcIBG0TcOtY.png",
+      "size": 4754
+    },
+    {
+      "url": "https://framerusercontent.com/assets/gI3gSjvQJmrr3qBjdVGqryBlWuc.mp4#t=0.1",
+      "method": "GET",
+      "status": 206,
+      "contentType": "video/mp4",
+      "localPath": "/framerusercontent.com/assets/gI3gSjvQJmrr3qBjdVGqryBlWuc.mp4",
+      "size": 9785200
+    }
+  ],
+  "apiReplay": {},
+  "wsReplay": {}
+}

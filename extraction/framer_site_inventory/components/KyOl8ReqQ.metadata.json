@@ -1,0 +1,80 @@
+{
+  "canonicalUrl": "https://framerusercontent.com/modules/acnYznxqCwTlxHhkdvSC/dE1Lp9pKJNUGMr8cBnun/KyOl8ReqQ.js",
+  "mapUrl": "https://framerusercontent.com/modules/acnYznxqCwTlxHhkdvSC/dE1Lp9pKJNUGMr8cBnun/KyOl8ReqQ.map",
+  "chunkHash": "KyOl8ReqQ",
+  "assetId": "acnYznxqCwTlxHhkdvSC",
+  "versionId": "dE1Lp9pKJNUGMr8cBnun",
+  "dependencies": [],
+  "externalImports": [],
+  "framerMetadata": {
+    "exports": {
+      "Props": {
+        "type": "tsType",
+        "annotations": {
+          "framerContractVersion": "1"
+        }
+      },
+      "default": {
+        "type": "reactComponent",
+        "name": "FramerKyOl8ReqQ",
+        "slots": [],
+        "annotations": {
+          "framerDisplayContentsDiv": "false",
+          "framerCanvasComponentVariantDetails": "{\"propertyName\":\"variant\",\"data\":{\"default\":{\"layout\":[\"fixed\",\"auto\"]},\"yU1qG7p9Q\":{\"layout\":[\"fixed\",\"auto\"]}}}",
+          "framerAutoSizeImages": "true",
+          "framerVariables": "{\"NVPnDHS03\":\"link\"}",
+          "framerIntrinsicWidth": "107",
+          "framerColorSyntax": "true",
+          "framerImmutableVariables": "true",
+          "framerIntrinsicHeight": "31",
+          "framerContractVersion": "1",
+          "framerComponentViewportWidth": "true"
+        }
+      },
+      "__FramerMetadata__": {
+        "type": "variable"
+      }
+    }
+  },
+  "addPropertyControls": {
+    "raw": "{NVPnDHS03:{title:\"Link\",type:ControlType.Link}}",
+    "props": {
+      "NVPnDHS03": {
+        "raw": "{title:\"Link\",type:ControlType.Link}",
+        "type": "Link",
+        "title": "Link"
+      }
+    }
+  },
+  "defaultProps": {
+    "height": 31,
+    "width": 107
+  },
+  "displayName": "Book Button",
+  "wrappedName": "FramerKyOl8ReqQ",
+  "authoredName": "Component",
+  "framerCss": [
+    "@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }",
+    ".framer-Heb67.framer-pq9xsi, .framer-Heb67 .framer-pq9xsi { display: block; }",
+    ".framer-Heb67.framer-5wyson { align-content: center; align-items: center; cursor: pointer; display: flex; flex-direction: row; flex-wrap: nowrap; gap: 8px; height: min-content; justify-content: center; overflow: var(--overflow-clip-fallback, clip); padding: 6px 14px 5px 14px; position: relative; text-decoration: none; width: 107px; will-change: var(--framer-will-change-override, transform); }",
+    ".framer-Heb67 .framer-12yq7d4 { flex: none; height: 8px; position: relative; width: 8px; }",
+    ".framer-Heb67 .framer-188a5vf { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 10px; height: min-content; justify-content: center; overflow: visible; padding: 0px; position: relative; width: min-content; }",
+    ".framer-Heb67 .framer-17dffc0 { flex: none; height: auto; position: relative; white-space: pre; width: auto; }",
+    ".framer-Heb67 .framer-460ut6 { bottom: -40px; flex: none; height: auto; left: 34%; position: absolute; white-space: pre; width: auto; z-index: 1; }",
+    ".framer-Heb67 .framer-1tio0g8 { flex: none; height: 8px; position: absolute; right: -24px; top: calc(51.61290322580647% - 8px / 2); width: 8px; z-index: 1; }",
+    ".framer-Heb67.framer-v-5wyson.hover .framer-12yq7d4 { left: -24px; position: absolute; top: calc(51.61290322580647% - 8px / 2); z-index: 1; }",
+    ".framer-Heb67.framer-v-5wyson.hover .framer-1tio0g8 { position: relative; right: unset; top: unset; }"
+  ],
+  "serializationHash": "framer-Heb67",
+  "annotations": {
+    "framerIntrinsicHeight": "31",
+    "framerIntrinsicWidth": "107",
+    "framerCanvasComponentVariantDetails": "{\"propertyName\":\"variant\",\"data\":{\"default\":{\"layout\":[\"fixed\",\"auto\"]},\"yU1qG7p9Q\":{\"layout\":[\"fixed\",\"auto\"]}}}",
+    "framerVariables": "{\"NVPnDHS03\":\"link\"}",
+    "framerImmutableVariables": "true",
+    "framerDisplayContentsDiv": "false",
+    "framerAutoSizeImages": "true",
+    "framerComponentViewportWidth": "true",
+    "framerColorSyntax": "true"
+  }
+}

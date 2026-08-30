@@ -1,0 +1,21 @@
+{
+  "canonicalUrl": "https://framerusercontent.com/modules/zSyuB7CilEtw7JXXCH2c/qMkBVKEAHEc9cg7Kmd5y/u1xzJc0hs.js",
+  "mapUrl": null,
+  "chunkHash": "u1xzJc0hs",
+  "assetId": "zSyuB7CilEtw7JXXCH2c",
+  "versionId": "qMkBVKEAHEc9cg7Kmd5y",
+  "kind": "compiled-only",
+  "dependencies": [],
+  "externalImports": [],
+  "framerMetadata": null,
+  "addPropertyControls": null,
+  "defaultProps": null,
+  "displayName": null,
+  "wrappedName": null,
+  "authoredName": "Component",
+  "framerCss": [
+    ".framer-VGkRY .framer-styles-preset-133opzl:not(.rich-text-wrapper), .framer-VGkRY .framer-styles-preset-133opzl.rich-text-wrapper p { --framer-font-family: \"BDO Grotesk Variable\", \"BDO Grotesk Variable Placeholder\", sans-serif; --framer-font-family-bold: \"Inter\", \"Inter Placeholder\", sans-serif; --framer-font-family-bold-italic: \"Inter\", \"Inter Placeholder\", sans-serif; --framer-font-family-italic: \"Inter\", \"Inter Placeholder\", sans-serif; --framer-font-open-type-features: normal; --framer-font-size: 11px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -0.05em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-976f1e54-5ebf-4616-8520-75ce55533f3f); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }"
+  ],
+  "serializationHash": null,
+  "annotations": null
+}

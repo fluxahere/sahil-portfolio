@@ -1,0 +1,96 @@
+{
+  "canonicalUrl": "https://framerusercontent.com/modules/heJvyNgnkeE4AQ2YZ1Wt/H2mUFqPSzKFCyc5Ou1fG/yRtlJwbNw.js",
+  "mapUrl": "https://framerusercontent.com/modules/heJvyNgnkeE4AQ2YZ1Wt/H2mUFqPSzKFCyc5Ou1fG/yRtlJwbNw.map",
+  "chunkHash": "yRtlJwbNw",
+  "assetId": "heJvyNgnkeE4AQ2YZ1Wt",
+  "versionId": "H2mUFqPSzKFCyc5Ou1fG",
+  "dependencies": [],
+  "externalImports": [],
+  "framerMetadata": {
+    "exports": {
+      "default": {
+        "type": "reactComponent",
+        "name": "FrameryRtlJwbNw",
+        "slots": [],
+        "annotations": {
+          "framerAutoSizeImages": "true",
+          "framerIntrinsicWidth": "46",
+          "framerImmutableVariables": "true",
+          "framerDisplayContentsDiv": "false",
+          "framerComponentViewportWidth": "true",
+          "framerContractVersion": "1",
+          "framerColorSyntax": "true",
+          "framerIntrinsicHeight": "16",
+          "framerVariables": "{\"aSn9dfh1C\":\"label\",\"E13QQRAQh\":\"index\",\"VJj1i0OmX\":\"link\"}",
+          "framerCanvasComponentVariantDetails": "{\"propertyName\":\"variant\",\"data\":{\"default\":{\"layout\":[\"auto\",\"auto\"]},\"obUJcZYyP\":{\"layout\":[\"auto\",\"auto\"]}}}"
+        }
+      },
+      "Props": {
+        "type": "tsType",
+        "annotations": {
+          "framerContractVersion": "1"
+        }
+      },
+      "__FramerMetadata__": {
+        "type": "variable"
+      }
+    }
+  },
+  "addPropertyControls": {
+    "raw": "{aSn9dfh1C:{defaultValue:\"Work\",title:\"Label\",type:ControlType.String},onaSn9dfh1CChange:{changes:\"aSn9dfh1C\",type:ControlType.ChangeHandler},E13QQRAQh:{defaultValue:\"01\",title:\"Index\",type:ControlType.String},onE13QQRAQhChange:{changes:\"E13QQRAQh\",type:ControlType.ChangeHandler},VJj1i0OmX:{title:\"Link\",type:ControlType.Link}}",
+    "props": {
+      "aSn9dfh1C": {
+        "raw": "{defaultValue:\"Work\",title:\"Label\",type:ControlType.String}",
+        "type": "String",
+        "title": "Label",
+        "defaultValue": "Work"
+      },
+      "onaSn9dfh1CChange": {
+        "raw": "{changes:\"aSn9dfh1C\",type:ControlType.ChangeHandler}",
+        "type": "ChangeHandler",
+        "changes": "aSn9dfh1C"
+      },
+      "E13QQRAQh": {
+        "raw": "{defaultValue:\"01\",title:\"Index\",type:ControlType.String}",
+        "type": "String",
+        "title": "Index",
+        "defaultValue": "01"
+      },
+      "onE13QQRAQhChange": {
+        "raw": "{changes:\"E13QQRAQh\",type:ControlType.ChangeHandler}",
+        "type": "ChangeHandler",
+        "changes": "E13QQRAQh"
+      },
+      "VJj1i0OmX": {
+        "raw": "{title:\"Link\",type:ControlType.Link}",
+        "type": "Link",
+        "title": "Link"
+      }
+    }
+  },
+  "defaultProps": {
+    "height": 16,
+    "width": 46
+  },
+  "displayName": "Nav Link",
+  "wrappedName": "FrameryRtlJwbNw",
+  "authoredName": "Component",
+  "framerCss": [
+    "@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }",
+    ".framer-7SHbk.framer-13oho15, .framer-7SHbk .framer-13oho15 { display: block; }",
+    ".framer-7SHbk.framer-1fn0uak { align-content: flex-start; align-items: flex-start; cursor: pointer; display: flex; flex-direction: row; flex-wrap: nowrap; gap: 6px; height: min-content; justify-content: flex-start; padding: 0px; position: relative; text-decoration: none; width: min-content; }",
+    ".framer-7SHbk .framer-1xr6ghp, .framer-7SHbk .framer-yf9q7m { flex: none; height: auto; position: relative; white-space: pre; width: auto; }"
+  ],
+  "serializationHash": "framer-7SHbk",
+  "annotations": {
+    "framerIntrinsicHeight": "16",
+    "framerIntrinsicWidth": "46",
+    "framerCanvasComponentVariantDetails": "{\"propertyName\":\"variant\",\"data\":{\"default\":{\"layout\":[\"auto\",\"auto\"]},\"obUJcZYyP\":{\"layout\":[\"auto\",\"auto\"]}}}",
+    "framerVariables": "{\"aSn9dfh1C\":\"label\",\"E13QQRAQh\":\"index\",\"VJj1i0OmX\":\"link\"}",
+    "framerImmutableVariables": "true",
+    "framerDisplayContentsDiv": "false",
+    "framerAutoSizeImages": "true",
+    "framerComponentViewportWidth": "true",
+    "framerColorSyntax": "true"
+  }
+}

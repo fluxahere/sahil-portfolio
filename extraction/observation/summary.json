@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "url": "https://anamorph.framer.website/",
+  "styles": {
+    "stylesheets": 11,
+    "rules": 793,
+    "keyframes": 8,
+    "mediaQueries": 24,
+    "containerQueries": 0,
+    "cssVariables": 801,
+    "variableReferences": 713,
+    "cssInJsBlocks": 0
+  },
+  "animations": {
+    "keyframes": 8,
+    "animationRules": 0,
+    "transitionRules": 0,
+    "scrollListeners": 21,
+    "intersectionObservers": 156,
+    "webAnimations": 0,
+    "requestAnimationFrame": 6
+  },
+  "runtime": {
+    "mode": "editable-scaffold",
+    "confidence": "medium",
+    "score": {
+      "runtime": 8,
+      "source": 30,
+      "static": 0
+    },
+    "reasons": [
+      "browser exposes WebGL/WebGL2 capability",
+      "framework/runtime signals suggest an approximate editable scaffold"
+    ],
+    "summary": {
+      "canvasCount": 0,
+      "videoCount": 4,
+      "webglAvailable": true,
+      "webglContextCanvases": 0,
+      "engines": [],
+      "rafAppFired": 0,
+      "rafFpsApprox": 0,
+      "shaderMatches": 0,
+      "fullscreenRuntimeLayers": 0,
+      "videoCanvasOverlays": 0
+    }
+  },
+  "files": {
+    "stylesJson": "styles.json",
+    "stylesMd": "styles.md",
+    "animationsJson": "animations.json",
+    "animationsMd": "animations.md",
+    "runtimeJson": "runtime_classification.json",
+    "runtimeMd": "runtime_classification.md"
+  }
+}

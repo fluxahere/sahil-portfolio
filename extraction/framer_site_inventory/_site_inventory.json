@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "resolvedAt": "2026-08-30T07:38:18.291Z",
+  "entryUrl": "https://anamorph.framer.website/",
+  "siteId": "3j7Poy0lZ13UKjfMcAkWTf",
+  "chunks": {
+    "rolldown-runtime": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rolldown-runtime.Dh6celcD.mjs",
+    "react": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/react.D20wc1Tc.mjs",
+    "motion": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/motion.BKNsybgV.mjs",
+    "framer": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/framer.CWQx4mjv.mjs",
+    "vbTtQKoql": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/vbTtQKoql.BmPE1e28.mjs",
+    "gpufTpA3b": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/gpufTpA3b.XHCDK5j9.mjs",
+    "shared-lib": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/shared-lib.Cvw2yV8X.mjs",
+    "rCLpRtOHL": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rCLpRtOHL.CGMUjzRJ.mjs",
+    "y7nbE6Esj4aesDZWQ-OoTso3pJWkwl8D5syEhmnvqDQ": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/y7nbE6Esj4aesDZWQ-OoTso3pJWkwl8D5syEhmnvqDQ.mqR8MrWP.mjs",
+    "rkMqKaCG4": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/rkMqKaCG4.Dg0WRx_k.mjs",
+    "RecTimer": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/RecTimer.BDamQKC1.mjs",
+    "x86Fka0x_": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/x86Fka0x_.EL8XOkmN.mjs",
+    "AKY6DYKHo": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/AKY6DYKHo.RELOscrx.mjs",
+    "ct4mKybhn1YjN3EiVlnLLOmj5sNUxG-C2ncdus9eaos": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/ct4mKybhn1YjN3EiVlnLLOmj5sNUxG-C2ncdus9eaos.Cm6GnGSy.mjs",
+    "script_main": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/script_main.vJ91nEwh.mjs"
+  },
+  "bundleMapUrl": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/shared-lib.Cvw2yV8X.mjs.map",
+  "scriptMainMapUrl": "https://framerusercontent.com/sites/3j7Poy0lZ13UKjfMcAkWTf/script_main.vJ91nEwh.mjs.map",
+  "routes": [],
+  "moduleUrls": [
+    "https://framerusercontent.com/modules/zSyuB7CilEtw7JXXCH2c/qMkBVKEAHEc9cg7Kmd5y/u1xzJc0hs.js",
+    "https://framerusercontent.com/modules/acnYznxqCwTlxHhkdvSC/dE1Lp9pKJNUGMr8cBnun/KyOl8ReqQ.js",
+    "https://framerusercontent.com/modules/heJvyNgnkeE4AQ2YZ1Wt/H2mUFqPSzKFCyc5Ou1fG/yRtlJwbNw.js",
+    "https://framerusercontent.com/modules/n0ER6TRxJIHtb02SxxH0/kaDUClvLQAI2ROOJzmVx/B4u2eWETH.js",
+    "https://framerusercontent.com/modules/ffFvPlUXR9yEXuqhAdek/hJVwhuQkBnPsvd2p1cwA/jIWArTvGL.js",
+    "https://framerusercontent.com/modules/wEfd4AQwfltxJ9Goos4D/6bnbYMZMaQi6c3TIp5ww/uutFgOzNd.js",
+    "https://framerusercontent.com/modules/UuqNurwvyiUFsmws9hT7/whE3aogL6xWxssJjkWEj/gXOiZJ8Yq.js",
+    "https://framerusercontent.com/modules/sDL8yxB72WzLyE8khoj6/fZCZovslchBuN66ZOc9Y/VZlCIATRE.js",
+    "https://framerusercontent.com/modules/kdQm9iDCKYfXU8AdeVzP/fE5a0CQ5vwwgx9vzKdt4/FilmRunner.js"
+  ],
+  "componentSummary": [
+    {
+      "chunkHash": "u1xzJc0hs",
+      "displayName": "u1xzJc0hs",
+      "kind": "compiled-only",
+      "hasAuthoredTsx": false,
+      "moduleUrl": "https://framerusercontent.com/modules/zSyuB7CilEtw7JXXCH2c/qMkBVKEAHEc9cg7Kmd5y/u1xzJc0hs.js",
+      "assetId": "zSyuB7CilEtw7JXXCH2c",
+      "versionId": "qMkBVKEAHEc9cg7Kmd5y",
+      "externalImports": [],
+      "dependencies": 0,
+      "files": {
+        "tsx": null,
+        "compiled": "components/zSyuB7Ci_u1xzJc0hs.compiled.js",
+        "map": null,
+        "metadata": "components/zSyuB7Ci_u1xzJc0hs.metadata.json"
+      }
+    },
+    {
+      "chunkHash": "KyOl8ReqQ",
+      "displayName": "Book Button",
+      "kind": "authored-recovered",
+      "hasAuthoredTsx": true,
+      "moduleUrl": "https://framerusercontent.com/modules/acnYznxqCwTlxHhkdvSC/dE1Lp9pKJNUGMr8cBnun/KyOl8ReqQ.js",
+      "assetId": "acnYznxqCwTlxHhkdvSC",
+      "versionId": "dE1Lp9pKJNUGMr8cBnun",
+      "externalImports": [],
+      "dependencies": 0,
+      "files": {
+        "tsx": "components/KyOl8ReqQ.tsx",
+        "compiled": "components/KyOl8ReqQ.compiled.js",
+        "map": "components/KyOl8ReqQ.map",
+        "metadata": "components/KyOl8ReqQ.metadata.json"
+      }
+    },
+    {
+      "chunkHash": "yRtlJwbNw",
+      "displayName": "Nav Link",
+      "kind": "authored-recovered",
+      "hasAuthoredTsx": true,
+      "moduleUrl": "https://framerusercontent.com/modules/heJvyNgnkeE4AQ2YZ1Wt/H2mUFqPSzKFCyc5Ou1fG/yRtlJwbNw.js",
+      "assetId": "heJvyNgnkeE4AQ2YZ1Wt",
+      "versionId": "H2mUFqPSzKFCyc5Ou1fG",
+      "externalImports": [],
+      "dependencies": 0,
+      "files": {
+        "tsx": "components/yRtlJwbNw.tsx",
+        "compiled": "components/yRtlJwbNw.compiled.js",
+        "map": "components/yRtlJwbNw.map",
+        "metadata": "components/yRtlJwbNw.metadata.json"
+      }
+    },
+    {
+      "chunkHash": "B4u2eWETH",
+      "displayName": "B4u2eWETH",
+      "kind": "compiled-only",
+      "hasAuthoredTsx": false,
+      "moduleUrl": "https://framerusercontent.com/modules/n0ER6TRxJIHtb02SxxH0/kaDUClvLQAI2ROOJzmVx/B4u2eWETH.js",
+      "assetId": "n0ER6TRxJIHtb02SxxH0",
+      "versionId": "kaDUClvLQAI2ROOJzmVx",
+      "externalImports": [],
+      "dependencies": 0,
+      "files": {
+        "tsx": null,
+        "compiled": "components/n0ER6TRx_B4u2eWETH.compiled.js",
+        "map": null,
+        "metadata": "components/n0ER6TRx_B4u2eWETH.metadata.json"
+      }
+    },
+    {
+      "chunkHash": "jIWArTvGL",
+      "displayName": "jIWArTvGL",
+      "kind": "compiled-only",
+      "hasAuthoredTsx": false,
+      "moduleUrl": "https://framerusercontent.com/modules/ffFvPlUXR9yEXuqhAdek/hJVwhuQkBnPsvd2p1cwA/jIWArTvGL.js",
+      "assetId": "ffFvPlUXR9yEXuqhAdek",
+      "versionId": "hJVwhuQkBnPsvd2p1cwA",
+      "externalImports": [],
+      "dependencies": 0,
+      "files": {
+        "tsx": null,
+        "compiled": "components/ffFvPlUX_jIWArTvGL.compiled.js",
+        "map": null,
+        "metadata": "components/ffFvPlUX_jIWArTvGL.metadata.json"
+      }
+    },
+    {
+      "chunkHash": "uutFgOzNd",
+      "displayName": "uutFgOzNd",
+      "kind": "compiled-only",
+      "hasAuthoredTsx": false,
+      "moduleUrl": "https://framerusercontent.com/modules/wEfd4AQwfltxJ9Goos4D/6bnbYMZMaQi6c3TIp5ww/uutFgOzNd.js",
+      "assetId": "wEfd4AQwfltxJ9Goos4D",
+      "versionId": "6bnbYMZMaQi6c3TIp5ww",
+      "externalImports": [],
+      "dependencies": 0,
+      "files": {
+        "tsx": null,
+        "compiled": "components/wEfd4AQw_uutFgOzNd.compiled.js",
+        "map": null,
+        "metadata": "components/wEfd4AQw_uutFgOzNd.metadata.json"
+      }
+    },
+    {
+      "chunkHash": "gXOiZJ8Yq",
+      "displayName": "gXOiZJ8Yq",
+      "kind": "compiled-only",
+      "hasAuthoredTsx": false,
+      "moduleUrl": "https://framerusercontent.com/modules/UuqNurwvyiUFsmws9hT7/whE3aogL6xWxssJjkWEj/gXOiZJ8Yq.js",
+      "assetId": "UuqNurwvyiUFsmws9hT7",
+      "versionId": "whE3aogL6xWxssJjkWEj",
+      "externalImports": [],
+      "dependencies": 0,
+      "files": {
+        "tsx": null,
+        "compiled": "components/UuqNurwv_gXOiZJ8Yq.compiled.js",
+        "map": null,
+        "metadata": "components/UuqNurwv_gXOiZJ8Yq.metadata.json"
+      }
+    },
+    {
+      "chunkHash": "VZlCIATRE",
+      "displayName": "Section Eyebrow",
+      "kind": "authored-recovered",
+      "hasAuthoredTsx": true,
+      "moduleUrl": "https://framerusercontent.com/modules/sDL8yxB72WzLyE8khoj6/fZCZovslchBuN66ZOc9Y/VZlCIATRE.js",
+      "assetId": "sDL8yxB72WzLyE8khoj6",
+      "versionId": "fZCZovslchBuN66ZOc9Y",
+      "externalImports": [],
+      "dependencies": 1,
+      "files": {
+        "tsx": "components/VZlCIATRE.tsx",
+        "compiled": "components/VZlCIATRE.compiled.js",
+        "map": "components/VZlCIATRE.map",
+        "metadata": "components/VZlCIATRE.metadata.json"
+      }
+    },
+    {
+      "chunkHash": "FilmRunner",
+      "displayName": "FilmRunner",
+      "kind": "authored-recovered",
+      "hasAuthoredTsx": true,
+      "moduleUrl": "https://framerusercontent.com/modules/kdQm9iDCKYfXU8AdeVzP/fE5a0CQ5vwwgx9vzKdt4/FilmRunner.js",
+      "assetId": "kdQm9iDCKYfXU8AdeVzP",
+      "versionId": "fE5a0CQ5vwwgx9vzKdt4",
+      "externalImports": [],
+      "dependencies": 0,
+      "files": {
+        "tsx": "components/FilmRunner.tsx",
+        "compiled": "components/FilmRunner.compiled.js",
+        "map": "components/FilmRunner.map",
+        "metadata": "components/FilmRunner.metadata.json"
+      }
+    }
+  ],
+  "blockers": []
+}

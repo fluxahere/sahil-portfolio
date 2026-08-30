@@ -1,0 +1,21 @@
+{
+  "canonicalUrl": "https://framerusercontent.com/modules/ffFvPlUXR9yEXuqhAdek/hJVwhuQkBnPsvd2p1cwA/jIWArTvGL.js",
+  "mapUrl": null,
+  "chunkHash": "jIWArTvGL",
+  "assetId": "ffFvPlUXR9yEXuqhAdek",
+  "versionId": "hJVwhuQkBnPsvd2p1cwA",
+  "kind": "compiled-only",
+  "dependencies": [],
+  "externalImports": [],
+  "framerMetadata": null,
+  "addPropertyControls": null,
+  "defaultProps": null,
+  "displayName": null,
+  "wrappedName": null,
+  "authoredName": "Component",
+  "framerCss": [
+    ".framer-krtpN .framer-styles-preset-1r0z97i:not(.rich-text-wrapper), .framer-krtpN .framer-styles-preset-1r0z97i.rich-text-wrapper a { --framer-link-hover-text-color: var(--token-40ef7a33-051b-4737-bc29-b96a310be4d5); --framer-link-text-color: var(--token-355ecbff-efda-4623-97c4-59c719f5d594); --framer-link-text-decoration: underline; --framer-link-text-decoration-color: var(--token-7aa5e6da-bd2c-4c60-9b70-102add5a2815); --framer-link-text-decoration-offset: 4px; transition-delay: 0s; transition-duration: 0.3s; transition-property: color,text-decoration-color,text-decoration-thickness,text-underline-offset; transition-timing-function: cubic-bezier(0.42, 0, 0.58, 1); }"
+  ],
+  "serializationHash": null,
+  "annotations": null
+}

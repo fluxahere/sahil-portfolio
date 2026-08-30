@@ -1,0 +1,15 @@
+import{jsx as _jsx,jsxs as _jsxs}from"react/jsx-runtime";import{addPropertyControls,ControlType}from"framer";import{useState,useEffect}from"react";/**
+ * @framerSupportedLayoutWidth any
+ * @framerSupportedLayoutHeight any
+ */export default function CheckoutLink(props){const{url,label}=props;const[loading,setLoading]=useState(false);// Reset the spinner so it never gets stuck: after a few seconds, and the moment
+// the user returns to the page (browser back from Polar restores it from bfcache
+// with loading still true).
+useEffect(()=>{if(!loading)return;const timer=setTimeout(()=>setLoading(false),4e3);const reset=()=>setLoading(false);window.addEventListener("pageshow",reset);return()=>{clearTimeout(timer);window.removeEventListener("pageshow",reset);};},[loading]);// url may arrive as a plain string OR a Framer link object ({ href } / { url })
+let raw=url;if(raw&&typeof raw==="object"){raw=raw.href||raw.url||raw.src||raw.path||"";}raw=typeof raw==="string"?raw.trim():"";let href=raw;if(typeof window!=="undefined"&&raw){try{const target=new URL(raw,window.location.origin);const incoming=new URLSearchParams(window.location.search);incoming.forEach((value,key)=>{if(/^utm_/i.test(key)||key==="ref"||key==="gclid"){target.searchParams.set(key,value);}});// Default source: if the visitor arrived with no utm_source, attribute the
+// sale to the website. A real source (framer-marketplace, etc.) is kept.
+if(!target.searchParams.has("utm_source")){target.searchParams.set("utm_source","website");}href=target.toString();}catch(e){href=raw;}}// Navigate in JS on click so it always stays in the same tab. Framer's runtime
+// can force a raw <a> with an external href to open a new tab regardless of
+// target=_self, so we cancel the default and drive the navigation ourselves.
+const handleClick=e=>{if(!href)return;e.preventDefault();setLoading(true);window.location.assign(href);};return /*#__PURE__*/_jsxs("a",{href:href||undefined,target:"_self","data-checkout-cta":"true",onClick:handleClick,style:{display:"flex",alignItems:"center",justifyContent:"center",width:"100%",padding:"16px 24px",boxSizing:"border-box",textDecoration:"none",color:"#0B0B0B",fontFamily:"'Google Sans', sans-serif",fontSize:16,fontWeight:500,letterSpacing:"-0.03em",cursor:"pointer"},children:[loading?/*#__PURE__*/_jsx("span",{style:{width:20,height:20,borderRadius:"50%",border:"2.5px solid rgba(11, 11, 11, 0.2)",borderTopColor:"#0B0B0B",animation:"checkoutLinkSpin 0.6s linear infinite"}}):label,/*#__PURE__*/_jsx("style",{children:`@keyframes checkoutLinkSpin { to { transform: rotate(360deg); } }`})]});}CheckoutLink.defaultProps={url:"",label:"Get Pro — $169"};addPropertyControls(CheckoutLink,{url:{type:ControlType.String,title:"URL",defaultValue:""},label:{type:ControlType.String,title:"Label",defaultValue:"Get Pro — $169"}});
+export const __FramerMetadata__ = {"exports":{"default":{"type":"reactComponent","name":"CheckoutLink","slots":[],"annotations":{"framerSupportedLayoutHeight":"any","framerSupportedLayoutWidth":"any","framerContractVersion":"1"}},"__FramerMetadata__":{"type":"variable"}}}
+//# sourceMappingURL=./CheckoutLink.map

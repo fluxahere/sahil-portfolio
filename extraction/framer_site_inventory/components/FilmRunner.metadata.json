@@ -1,0 +1,228 @@
+{
+  "canonicalUrl": "https://framerusercontent.com/modules/kdQm9iDCKYfXU8AdeVzP/fE5a0CQ5vwwgx9vzKdt4/FilmRunner.js",
+  "mapUrl": "https://framerusercontent.com/modules/kdQm9iDCKYfXU8AdeVzP/fE5a0CQ5vwwgx9vzKdt4/FilmRunner.map",
+  "chunkHash": "FilmRunner",
+  "assetId": "kdQm9iDCKYfXU8AdeVzP",
+  "versionId": "fE5a0CQ5vwwgx9vzKdt4",
+  "dependencies": [],
+  "externalImports": [],
+  "framerMetadata": {
+    "exports": {
+      "default": {
+        "type": "reactComponent",
+        "name": "FilmRunner",
+        "slots": [],
+        "annotations": {
+          "framerContractVersion": "1",
+          "framerSupportedLayoutHeight": "auto",
+          "framerSupportedLayoutWidth": "auto"
+        }
+      },
+      "__FramerMetadata__": {
+        "type": "variable"
+      }
+    }
+  },
+  "addPropertyControls": {
+    "raw": "{boardWidth:{type:ControlType.Number,title:\"Board Width\",defaultValue:250,min:180,max:640,step:2,unit:\"px\"},boardHeight:{type:ControlType.Number,title:\"Board Height\",defaultValue:120,min:90,max:360,step:2,unit:\"px\"},speed:{type:ControlType.Number,title:\"Speed\",defaultValue:180,min:80,max:360,step:5},characterColor:{type:ControlType.Color,title:\"Character\",defaultValue:\"rgb(244,242,237)\"},obstacleColor:{type:ControlType.Color,title:\"Obstacle\",defaultValue:\"rgba(244,242,237,0.6)\"},accentColor:{type:ControlType.Color,title:\"Accent\",defaultValue:\"rgb(219,57,3)\"},groundColor:{type:ControlType.Color,title:\"Ground\",defaultValue:\"rgba(244,242,237,0.3)\"},boardBackground:{type:ControlType.Color,title:\"Board BG\",defaultValue:\"rgba(0,0,0,0)\"},borderColor:{type:ControlType.Color,title:\"Border\",defaultValue:\"rgba(244,242,237,0.08)\"},borderTop:{type:ControlType.Boolean,title:\"Top Border\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"},borderRight:{type:ControlType.Boolean,title:\"Right Border\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"},borderBottom:{type:ControlType.Boolean,title:\"Bottom Border\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"},borderLeft:{type:ControlType.Boolean,title:\"Left Border\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"},cornerRadius:{type:ControlType.Number,title:\"Radius\",defaultValue:16,min:0,max:40,step:1,unit:\"px\"},showScore:{type:ControlType.Boolean,title:\"Score\",defaultValue:true,enabledTitle:\"Show\",disabledTitle:\"Hide\"},showScanlines:{type:ControlType.Boolean,title:\"Scanlines\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"},showGroundLine:{type:ControlType.Boolean,title:\"Ground Line\",defaultValue:true,enabledTitle:\"Show\",disabledTitle:\"Hide\"},groundOpacity:{type:ControlType.Number,title:\"Ground Opacity\",defaultValue:.9,min:0,max:1,step:.05},groundFade:{type:ControlType.Number,title:\"Ground Fade\",defaultValue:14,min:0,max:45,step:1,unit:\"%\"},fontFamily:{type:ControlType.String,title:\"Font Family\",defaultValue:\"BDO Grotesk\",placeholder:\"BDO Grotesk\"},coinsEnabled:{type:ControlType.Boolean,title:\"Coins\",defaultValue:true,enabledTitle:\"Show\",disabledTitle:\"Hide\"},coinSize:{type:ControlType.Number,title:\"Coin Size\",defaultValue:28,min:16,max:72,step:1,unit:\"px\"},coinColor:{type:ControlType.Color,title:\"Coin\",defaultValue:\"rgb(255,255,255)\"},jumpHoldMs:{type:ControlType.Number,title:\"Jump Hold\",defaultValue:150,min:0,max:320,step:5,unit:\"ms\"},jumpSustainGravity:{type:ControlType.Number,title:\"Jump Boost\",defaultValue:.45,min:.15,max:1,step:.05},jumpCutStrength:{type:ControlType.Number,title:\"Jump Cut\",defaultValue:.4,min:0,max:1,step:.05},difficulty:{type:ControlType.Enum,title:\"Difficulty\",defaultValue:\"Easy\",options:[\"Easy\",\"Medium\",\"Hard\"],optionTitles:[\"Easy\",\"Medium\",\"Hard\"],displaySegmentedControl:true}}",
+    "props": {
+      "boardWidth": {
+        "raw": "{type:ControlType.Number,title:\"Board Width\",defaultValue:250,min:180,max:640,step:2,unit:\"px\"}",
+        "type": "Number",
+        "title": "Board Width",
+        "defaultValue": 250,
+        "min": 180,
+        "max": 640,
+        "step": 2
+      },
+      "boardHeight": {
+        "raw": "{type:ControlType.Number,title:\"Board Height\",defaultValue:120,min:90,max:360,step:2,unit:\"px\"}",
+        "type": "Number",
+        "title": "Board Height",
+        "defaultValue": 120,
+        "min": 90,
+        "max": 360,
+        "step": 2
+      },
+      "speed": {
+        "raw": "{type:ControlType.Number,title:\"Speed\",defaultValue:180,min:80,max:360,step:5}",
+        "type": "Number",
+        "title": "Speed",
+        "defaultValue": 180,
+        "min": 80,
+        "max": 360,
+        "step": 5
+      },
+      "characterColor": {
+        "raw": "{type:ControlType.Color,title:\"Character\",defaultValue:\"rgb(244,242,237)\"}",
+        "type": "Color",
+        "title": "Character",
+        "defaultValue": "rgb(244,242,237)"
+      },
+      "obstacleColor": {
+        "raw": "{type:ControlType.Color,title:\"Obstacle\",defaultValue:\"rgba(244,242,237,0.6)\"}",
+        "type": "Color",
+        "title": "Obstacle",
+        "defaultValue": "rgba(244,242,237,0.6)"
+      },
+      "accentColor": {
+        "raw": "{type:ControlType.Color,title:\"Accent\",defaultValue:\"rgb(219,57,3)\"}",
+        "type": "Color",
+        "title": "Accent",
+        "defaultValue": "rgb(219,57,3)"
+      },
+      "groundColor": {
+        "raw": "{type:ControlType.Color,title:\"Ground\",defaultValue:\"rgba(244,242,237,0.3)\"}",
+        "type": "Color",
+        "title": "Ground",
+        "defaultValue": "rgba(244,242,237,0.3)"
+      },
+      "boardBackground": {
+        "raw": "{type:ControlType.Color,title:\"Board BG\",defaultValue:\"rgba(0,0,0,0)\"}",
+        "type": "Color",
+        "title": "Board BG",
+        "defaultValue": "rgba(0,0,0,0)"
+      },
+      "borderColor": {
+        "raw": "{type:ControlType.Color,title:\"Border\",defaultValue:\"rgba(244,242,237,0.08)\"}",
+        "type": "Color",
+        "title": "Border",
+        "defaultValue": "rgba(244,242,237,0.08)"
+      },
+      "borderTop": {
+        "raw": "{type:ControlType.Boolean,title:\"Top Border\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"}",
+        "type": "Boolean",
+        "title": "Top Border"
+      },
+      "borderRight": {
+        "raw": "{type:ControlType.Boolean,title:\"Right Border\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"}",
+        "type": "Boolean",
+        "title": "Right Border"
+      },
+      "borderBottom": {
+        "raw": "{type:ControlType.Boolean,title:\"Bottom Border\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"}",
+        "type": "Boolean",
+        "title": "Bottom Border"
+      },
+      "borderLeft": {
+        "raw": "{type:ControlType.Boolean,title:\"Left Border\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"}",
+        "type": "Boolean",
+        "title": "Left Border"
+      },
+      "cornerRadius": {
+        "raw": "{type:ControlType.Number,title:\"Radius\",defaultValue:16,min:0,max:40,step:1,unit:\"px\"}",
+        "type": "Number",
+        "title": "Radius",
+        "defaultValue": 16,
+        "min": 0,
+        "max": 40,
+        "step": 1
+      },
+      "showScore": {
+        "raw": "{type:ControlType.Boolean,title:\"Score\",defaultValue:true,enabledTitle:\"Show\",disabledTitle:\"Hide\"}",
+        "type": "Boolean",
+        "title": "Score"
+      },
+      "showScanlines": {
+        "raw": "{type:ControlType.Boolean,title:\"Scanlines\",defaultValue:false,enabledTitle:\"On\",disabledTitle:\"Off\"}",
+        "type": "Boolean",
+        "title": "Scanlines"
+      },
+      "showGroundLine": {
+        "raw": "{type:ControlType.Boolean,title:\"Ground Line\",defaultValue:true,enabledTitle:\"Show\",disabledTitle:\"Hide\"}",
+        "type": "Boolean",
+        "title": "Ground Line"
+      },
+      "groundOpacity": {
+        "raw": "{type:ControlType.Number,title:\"Ground Opacity\",defaultValue:.9,min:0,max:1,step:.05}",
+        "type": "Number",
+        "title": "Ground Opacity",
+        "min": 0,
+        "max": 1
+      },
+      "groundFade": {
+        "raw": "{type:ControlType.Number,title:\"Ground Fade\",defaultValue:14,min:0,max:45,step:1,unit:\"%\"}",
+        "type": "Number",
+        "title": "Ground Fade",
+        "defaultValue": 14,
+        "min": 0,
+        "max": 45,
+        "step": 1
+      },
+      "fontFamily": {
+        "raw": "{type:ControlType.String,title:\"Font Family\",defaultValue:\"BDO Grotesk\",placeholder:\"BDO Grotesk\"}",
+        "type": "String",
+        "title": "Font Family",
+        "defaultValue": "BDO Grotesk"
+      },
+      "coinsEnabled": {
+        "raw": "{type:ControlType.Boolean,title:\"Coins\",defaultValue:true,enabledTitle:\"Show\",disabledTitle:\"Hide\"}",
+        "type": "Boolean",
+        "title": "Coins"
+      },
+      "coinSize": {
+        "raw": "{type:ControlType.Number,title:\"Coin Size\",defaultValue:28,min:16,max:72,step:1,unit:\"px\"}",
+        "type": "Number",
+        "title": "Coin Size",
+        "defaultValue": 28,
+        "min": 16,
+        "max": 72,
+        "step": 1
+      },
+      "coinColor": {
+        "raw": "{type:ControlType.Color,title:\"Coin\",defaultValue:\"rgb(255,255,255)\"}",
+        "type": "Color",
+        "title": "Coin",
+        "defaultValue": "rgb(255,255,255)"
+      },
+      "jumpHoldMs": {
+        "raw": "{type:ControlType.Number,title:\"Jump Hold\",defaultValue:150,min:0,max:320,step:5,unit:\"ms\"}",
+        "type": "Number",
+        "title": "Jump Hold",
+        "defaultValue": 150,
+        "min": 0,
+        "max": 320,
+        "step": 5
+      },
+      "jumpSustainGravity": {
+        "raw": "{type:ControlType.Number,title:\"Jump Boost\",defaultValue:.45,min:.15,max:1,step:.05}",
+        "type": "Number",
+        "title": "Jump Boost",
+        "max": 1
+      },
+      "jumpCutStrength": {
+        "raw": "{type:ControlType.Number,title:\"Jump Cut\",defaultValue:.4,min:0,max:1,step:.05}",
+        "type": "Number",
+        "title": "Jump Cut",
+        "min": 0,
+        "max": 1
+      },
+      "difficulty": {
+        "raw": "{type:ControlType.Enum,title:\"Difficulty\",defaultValue:\"Easy\",options:[\"Easy\",\"Medium\",\"Hard\"],optionTitles:[\"Easy\",\"Medium\",\"Hard\"],displaySegmentedControl:true}",
+        "type": "Enum",
+        "title": "Difficulty",
+        "defaultValue": "Easy",
+        "options": [
+          "Easy",
+          "Medium",
+          "Hard"
+        ],
+        "optionTitles": [
+          "Easy",
+          "Medium",
+          "Hard"
+        ]
+      }
+    }
+  },
+  "defaultProps": null,
+  "displayName": null,
+  "wrappedName": null,
+  "authoredName": "Component",
+  "framerCss": null,
+  "serializationHash": null,
+  "annotations": {
+    "framerSupportedLayoutWidth": "auto",
+    "framerSupportedLayoutHeight": "auto"
+  }
+}
